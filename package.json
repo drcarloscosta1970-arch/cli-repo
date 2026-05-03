@@ -1,0 +1,25 @@
+{
+  "name": "clinic-competitive-intelligence",
+  "version": "1.0.0",
+  "description": "Framework de inteligência competitiva para clínicas médicas — geração automatizada de relatórios Word e apresentações PowerPoint",
+  "type": "module",
+  "scripts": {
+    "report": "node scripts/generate-report.mjs",
+    "presentation": "node scripts/generate-presentation.mjs",
+    "all": "node scripts/generate-report.mjs && node scripts/generate-presentation.mjs"
+  },
+  "keywords": [
+    "healthcare",
+    "competitive-intelligence",
+    "clinic",
+    "powerpoint",
+    "word",
+    "pptxgenjs",
+    "docx"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^9.6.1",
+    "pptxgenjs": "^3.12.0"
+  }
+}

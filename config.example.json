@@ -1,0 +1,133 @@
+{
+  "_instrucoes": "Copie este arquivo para config.json e preencha com os dados reais. config.json está no .gitignore e NUNCA deve ser commitado.",
+  "clinic": {
+    "name": "NOME DA CLINICA",
+    "tagline": "Especialidades e Exames",
+    "city": "CIDADE",
+    "state": "UF",
+    "address": "Rua EXEMPLO, 100 — Bairro",
+    "phones": ["(XX) XXXXX-XXXX"],
+    "email": "contato@SUACLINICA.com.br",
+    "website": "SUACLINICA.com.br",
+    "instagram": "@SUACLINICA",
+    "founded": "AAAA",
+    "doctors": 0,
+    "specialties": [
+      "Clínico Geral",
+      "Cardiologia",
+      "Ginecologia",
+      "Ortopedia"
+    ],
+    "exams": [
+      "Ultrassonografia",
+      "Eletrocardiograma",
+      "Raio-X",
+      "Exame Laboratorial"
+    ],
+    "agreements": [
+      "Convênio Corporativo A",
+      "Convênio Corporativo B",
+      "Convênio Corporativo C"
+    ]
+  },
+  "report": {
+    "date": "Mês AAAA",
+    "region": "NOME DA REGIÃO",
+    "outputPath": "./output"
+  },
+  "competitors": [
+    {
+      "name": "Concorrente A",
+      "city": "Cidade",
+      "type": "Hospital",
+      "distance": "Concorrência direta",
+      "agreements": ["Unimed", "SUS"],
+      "strengths": [
+        "Estrutura hospitalar completa",
+        "Marca consolidada"
+      ],
+      "weaknesses": [
+        "Atendimento burocrático",
+        "Filas longas"
+      ],
+      "satisfaction": 6,
+      "satisfactionNote": "Reclamações no Reclame Aqui",
+      "color": "C0392B"
+    },
+    {
+      "name": "Concorrente B",
+      "city": "Cidade Próxima",
+      "type": "Marketplace",
+      "distance": "~10 km",
+      "agreements": ["Próprio (marketplace)"],
+      "strengths": [
+        "Preços competitivos",
+        "App moderno"
+      ],
+      "weaknesses": [
+        "Sem vínculo com paciente",
+        "Cancelamentos frequentes"
+      ],
+      "satisfaction": 5,
+      "satisfactionNote": "Regular — cancelamentos",
+      "color": "E67E22"
+    }
+  ],
+  "prices": {
+    "specialties": [
+      { "name": "Clínico Geral",  "private": 110, "discount": 59 },
+      { "name": "Cardiologia",    "private": 129, "discount": 95 },
+      { "name": "Ginecologia",    "private": 129, "discount": 95 },
+      { "name": "Dermatologia",   "private": 129, "discount": 95 },
+      { "name": "Ortopedia",      "private": 129, "discount": 95 },
+      { "name": "Psicologia",     "private":  99, "discount": 70 }
+    ],
+    "exams": [
+      { "name": "Tomografia",        "range": "R$ 350–550" },
+      { "name": "Ressonância",        "range": "R$ 700–1.200" },
+      { "name": "Ultrassonografia",   "range": "R$ 120–200" },
+      { "name": "Raio-X",             "range": "R$ 60–120" }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Diferencial competitivo 1",
+      "Diferencial competitivo 2",
+      "Diferencial competitivo 3",
+      "Diferencial competitivo 4"
+    ],
+    "weaknesses": [
+      "Ponto a melhorar 1",
+      "Ponto a melhorar 2",
+      "Ponto a melhorar 3"
+    ],
+    "opportunities": [
+      "Oportunidade de mercado 1",
+      "Oportunidade de mercado 2"
+    ],
+    "threats": [
+      "Ameaça externa 1",
+      "Ameaça externa 2"
+    ]
+  },
+  "actionPlan": [
+    {
+      "priority": "ALTA",
+      "action": "Ação prioritária 1",
+      "description": "Descreva o que precisa ser feito e a métrica de sucesso.",
+      "color": "C0392B"
+    },
+    {
+      "priority": "MÉDIA",
+      "action": "Ação prioritária 2",
+      "description": "Descreva o que precisa ser feito e o prazo esperado.",
+      "color": "F39C12"
+    },
+    {
+      "priority": "CONTÍNUA",
+      "action": "Ação de monitoramento",
+      "description": "Descreva a rotina de acompanhamento e sua frequência.",
+      "color": "27AE60"
+    }
+  ]
+}

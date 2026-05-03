@@ -1,0 +1,30 @@
+node_modules/
+package-lock.json
+
+# Dados sensíveis — NUNCA subir
+config.json
+output/
+
+# Documentos gerados
+*.docx
+*.pptx
+*.xlsx
+*.pdf
+*.csv
+
+# Variáveis de ambiente e credenciais
+*.env
+.env*
+*.key
+*.pem
+secrets/
+
+# Arquivos temporários e de sistema
+*.log
+*.bak
+*.tmp
+*.db
+*.sqlite
+*.backup
+.DS_Store
+Thumbs.db
